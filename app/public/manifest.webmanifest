@@ -1,0 +1,25 @@
+{
+  "name": "Life Ontology OS",
+  "short_name": "Ontology OS",
+  "description": "Local-first learning OS powered by a shared ontology engine. Active mode: SSC CGL 2027 Hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#1E3A5F",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rule-target-speed",
+    "version": "1.0",
+    "label": "Tier 1 Sectional Speed Target",
+    "description": "25 questions in 15 minutes = 36 seconds/question average ceiling.",
+    "key": "target_sec_per_q",
+    "value": 36,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "rule-accuracy-floor",
+    "version": "1.0",
+    "label": "Accuracy Threshold",
+    "description": "Below 80% accuracy flags a chapter as Needs Review before pushing speed.",
+    "key": "accuracy_threshold_pct",
+    "value": 80,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "rule-phase-split",
+    "version": "1.0",
+    "label": "Divide & Conquer Split",
+    "description": "Rule/Concept first (30%), Timed PYQs 2018–2026 (55%), Recap & Mistake cards (15%).",
+    "key": "phase_split",
+    "value": "30 / 55 / 15",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "rule-card-cap",
+    "version": "1.0",
+    "label": "Daily Recap Cap",
+    "description": "Surface manageable daily reviews so missed days never cause burnout.",
+    "key": "daily_card_cap",
+    "value": 20,
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "rule-rest-day",
+    "version": "1.0",
+    "label": "0-Hour Day Policy",
+    "description": "No streak punishment. Resume gently with next-in-queue + yesterday's cards.",
+    "key": "rest_day_policy",
+    "value": "gentle_resume",
+    "updatedAt": "2026-12-22"
+  }
+]

@@ -1,0 +1,681 @@
+{
+  "catalogs": [
+    {
+      "id": "quant",
+      "name": "Quantitative Aptitude",
+      "shortName": "Quant",
+      "primaryEducator": "Gagan Pratap Maths",
+      "companionBook": "Pinnacle SSC Maths 6800+ TCS PYQ",
+      "targetSecPerQ": 36,
+      "weightageNote": "Tier 1: 25 Qs / 15m (36s/Q) • Tier 2: 30 Qs (90 marks)",
+      "resources": [
+        {
+          "id": "res-quant-gagan",
+          "type": "youtube",
+          "title": "Gagan Pratap — Type-wise Marathons & 88 Days Course",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+Maths+88+days+complete+course",
+          "note": "Watch at 1.25x–1.5x; focus on shortcuts & PYQ speed, skip basic derivations."
+        },
+        {
+          "id": "res-quant-rbe",
+          "type": "youtube",
+          "title": "RBE — Live Mock Analyses & Shift Standards",
+          "creator": "RBE (Shubham Jain)",
+          "url": "https://www.youtube.com/results?search_query=RBE+Shubham+Jain+SSC+CGL+maths+analysis",
+          "note": "Use for exam-level calibration and cutoff strategy."
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English Comprehension",
+      "shortName": "English",
+      "primaryEducator": "Rani Ma'am + Neetu Singh",
+      "companionBook": "Neetu Singh Vol 1 + Black Book of Vocab",
+      "targetSecPerQ": 30,
+      "weightageNote": "Tier 1: 25 Qs / 15m • Tier 2: 45 Qs / 40m (135 marks!)",
+      "resources": [
+        {
+          "id": "res-eng-rani",
+          "type": "youtube",
+          "title": "Rani Ma'am — 60 Important Rules of Grammar",
+          "creator": "English With Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+60+important+rules+of+grammar+SSC",
+          "note": "Priority focus: learn the rule first, then drill error spotting."
+        },
+        {
+          "id": "res-eng-neetu",
+          "type": "youtube",
+          "title": "Neetu Singh — Plinth to Paramount Grammar",
+          "creator": "KD Live / Neetu Singh Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Neetu+Singh+Mam+Plinth+to+Paramount+grammar+playlist",
+          "note": "Clean rule-by-rule companion reference."
+        }
+      ]
+    },
+    {
+      "id": "gk",
+      "name": "General Awareness (GK)",
+      "shortName": "GK",
+      "primaryEducator": "Parmar SSC",
+      "companionBook": "Lucent's GK + Pinnacle GK 6500+ MCQs",
+      "targetSecPerQ": 20,
+      "weightageNote": "Tier 1: 25 Qs • Tier 2: 25 Qs (75 marks) — pure recall speed",
+      "resources": [
+        {
+          "id": "res-gk-parmar",
+          "type": "youtube",
+          "title": "Parmar SSC — Blitz Series (Polity, History, Geo, Science)",
+          "creator": "Parmar SSC",
+          "url": "https://www.youtube.com/results?search_query=Parmar+SSC+Blitz+series+SSC+CGL",
+          "note": "High-density, zero fluff; convert key facts directly into flashcards."
+        },
+        {
+          "id": "res-gk-parcham",
+          "type": "youtube",
+          "title": "Parcham Classes — Visual Static GK",
+          "creator": "Parcham Classes",
+          "url": "https://www.youtube.com/results?search_query=Parcham+Classes+static+GK+SSC+CGL",
+          "note": "Great visual maps for festivals, dances, rivers, and national parks."
+        }
+      ]
+    },
+    {
+      "id": "reasoning",
+      "name": "General Intelligence & Reasoning",
+      "shortName": "Reasoning",
+      "primaryEducator": "e1 Coaching (Kamal Sir)",
+      "companionBook": "Pinnacle SSC Reasoning Chapter-Wise TCS PYQ",
+      "targetSecPerQ": 32,
+      "weightageNote": "Tier 1: 25 Qs / 15m • Tier 2: 30 Qs (90 marks)",
+      "resources": [
+        {
+          "id": "res-reas-e1",
+          "type": "youtube",
+          "title": "e1 Coaching — Reasoning Speed & Modern Patterns",
+          "creator": "e1 Coaching Center (Kamal Sir)",
+          "url": "https://www.youtube.com/results?search_query=e1+coaching+center+reasoning+SSC+CGL",
+          "note": "Sharp approach for recent harder puzzle & series patterns."
+        },
+        {
+          "id": "res-reas-piyush",
+          "type": "youtube",
+          "title": "Piyush Varshney Sir — Reasoning Playlist",
+          "creator": "Piyush Varshney",
+          "url": "https://www.youtube.com/results?search_query=Piyush+Varshney+Sir+reasoning+SSC+CGL",
+          "note": "Alternative deep-dive when a specific topic feels slow."
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "q-percentage",
+      "catalogId": "quant",
+      "title": "Percentage & Successive Change",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "keyFocus": "Fraction-to-percent table, AB rule, successive discount, election & income-expenditure speed ratios.",
+      "status": "drilling",
+      "phases": { "concept": true, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-pct",
+          "type": "youtube",
+          "title": "Percentage Marathon (Speed Shortcuts)",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+percentage+marathon+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-profit-loss",
+      "catalogId": "quant",
+      "title": "Profit, Loss & Discount",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 50,
+      "keyFocus": "CP:SP:MP ratio chaining, dishonest shopkeeper, equivalent single discount, markup tricks.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-pl",
+          "type": "youtube",
+          "title": "Profit & Loss Type-wise PYQs",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+profit+loss+discount+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-ratio-mixture",
+      "catalogId": "quant",
+      "title": "Ratio, Proportion & Alligation",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 40,
+      "keyFocus": "Balancing ratios without x, replacement formula, cross-method for weighted average.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-ratio",
+          "type": "youtube",
+          "title": "Ratio & Alligation PYQ Shortcuts",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+ratio+proportion+alligation+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-si-ci",
+      "catalogId": "quant",
+      "title": "Simple & Compound Interest",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "keyFocus": "Tree vs effective rate table (2yr/3yr), CI−SI difference formulas, installment shortcuts.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-sici",
+          "type": "youtube",
+          "title": "CI & SI Installments & Effective Rate",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+compound+interest+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-time-work",
+      "catalogId": "quant",
+      "title": "Time, Work & Pipes",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 35,
+      "keyFocus": "LCM efficiency method, alternate-day cycles, MDH chain rule, leaving-before-end trick.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-tw",
+          "type": "youtube",
+          "title": "Time & Work Fast PYQs",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+time+and+work+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-tsd",
+      "catalogId": "quant",
+      "title": "Time, Speed & Distance (Trains/Boats)",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 45,
+      "keyFocus": "Inverse speed-time ratio, relative speed, early-late formula, thief-police & circular track.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-tsd",
+          "type": "youtube",
+          "title": "TSD & Races One-Shot",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+time+speed+distance+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-algebra",
+      "catalogId": "quant",
+      "title": "Algebra & Value Putting",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "keyFocus": "x + 1/x ladder, cubic identities (a³+b³+c³−3abc), symmetry & safe value-putting.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-alg",
+          "type": "youtube",
+          "title": "Algebra TCS PYQs & Tricks",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+algebra+SSC+CGL+PYQ"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-trigonometry",
+      "catalogId": "quant",
+      "title": "Trigonometry & Heights",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 40,
+      "keyFocus": "Complementary pairs, Pythagorean triplets, max/min values, standard 30/45/60 ratio triangles.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-trig",
+          "type": "youtube",
+          "title": "Trigonometry Speed Drills",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+trigonometry+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-geometry",
+      "catalogId": "quant",
+      "title": "Geometry (Triangles & Circles)",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 60,
+      "keyFocus": "Angle bisector, Stewart/Apollonius, chord-tangent power theorems, cyclic quad & mass point.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-geo",
+          "type": "youtube",
+          "title": "Geometry Theorem Marathon",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+geometry+theorems+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-mensuration",
+      "catalogId": "quant",
+      "title": "Mensuration 2D & 3D",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 45,
+      "keyFocus": "11/7 divisibility elimination, frustum/pyramid/prism volumes, melting & recasting ratios.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-mens",
+          "type": "youtube",
+          "title": "Mensuration 2D & 3D Formulas + PYQ",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+mensuration+3D+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "q-number-system",
+      "catalogId": "quant",
+      "title": "Number System, Divisibility & HCF/LCM",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 40,
+      "keyFocus": "7/11/13/72/88/99 divisibility rules, remainder cyclicity, factor count & trailing zeros.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-q-ns",
+          "type": "youtube",
+          "title": "Number System Divisibility PYQs",
+          "creator": "Gagan Pratap Maths",
+          "url": "https://www.youtube.com/results?search_query=Gagan+Pratap+number+system+divisibility+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-sva",
+      "catalogId": "english",
+      "title": "Subject-Verb Agreement",
+      "kind": "rule",
+      "priority": 1,
+      "estimatedMinutes": 35,
+      "keyFocus": "Either/neither/each/one of, along with vs not only...but also, collective nouns & fractional subjects.",
+      "status": "learning",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-sva",
+          "type": "youtube",
+          "title": "Subject-Verb Agreement Rules + Errors",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+subject+verb+agreement+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-tenses-cond",
+      "catalogId": "english",
+      "title": "Tenses & Conditionals",
+      "kind": "rule",
+      "priority": 1,
+      "estimatedMinutes": 40,
+      "keyFocus": "Sequence of tenses, since/for, past perfect pairs, Type 1/2/3 conditional & wish/as if inversion.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-tc",
+          "type": "youtube",
+          "title": "Tenses & Conditionals — 60 Rules",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+tenses+conditionals+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-prepositions",
+      "catalogId": "english",
+      "title": "Fixed Prepositions & Phrasal Verbs",
+      "kind": "rule",
+      "priority": 1,
+      "estimatedMinutes": 35,
+      "keyFocus": "High-frequency SSC pairs (abstain from, prefer to, cope with, senior to, comply with).",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-prep",
+          "type": "youtube",
+          "title": "Fixed Prepositions Marathon",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+fixed+prepositions+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-voice-narr",
+      "catalogId": "english",
+      "title": "Active/Passive Voice & Narration",
+      "kind": "rule",
+      "priority": 1,
+      "estimatedMinutes": 35,
+      "keyFocus": "High-accuracy free marks in Tier 2: eliminate wrong tense/helping-verb options in under 15s.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-vn",
+          "type": "youtube",
+          "title": "Voice & Narration Option Elimination",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+active+passive+narration+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-pronoun-adj",
+      "catalogId": "english",
+      "title": "Pronouns, Adjectives & Inversion",
+      "kind": "rule",
+      "priority": 2,
+      "estimatedMinutes": 35,
+      "keyFocus": "231/123 pronoun order, who vs whom, fewer vs less, scarcely/hardly/no sooner inversion.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-pa",
+          "type": "youtube",
+          "title": "Pronoun & Adjective Error Spotting",
+          "creator": "Neetu Singh Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Neetu+Singh+pronoun+adjective+rules+SSC"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-cloze-pqrs",
+      "catalogId": "english",
+      "title": "Cloze Test & PQRS Parajumbles",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "keyFocus": "Tone & connector anchoring, noun→pronoun pairs, mandatory link elimination for Tier 2 weightage.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-cp",
+          "type": "youtube",
+          "title": "Cloze Test & PQRS Practice",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+cloze+test+PQRS+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "e-vocab",
+      "catalogId": "english",
+      "title": "OWS, Idioms & Synonyms (Black Book)",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 25,
+      "keyFocus": "Most-repeated TCS 2018–2026 words via spaced repetition instead of passive reading.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-e-voc",
+          "type": "youtube",
+          "title": "Repeated TCS Vocab & Idioms",
+          "creator": "Rani Ma'am",
+          "url": "https://www.youtube.com/results?search_query=Rani+Mam+SSC+CGL+repeated+vocab+idioms"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "g-polity",
+      "catalogId": "gk",
+      "title": "Indian Polity (Articles & Amendments)",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "keyFocus": "Fundamental Rights (12–35), DPSP (36–51), Writs, Parliament, 42nd/44th/73rd/86th/101st amendments.",
+      "status": "learning",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-g-pol",
+          "type": "youtube",
+          "title": "Polity One-Shot / Blitz Series",
+          "creator": "Parmar SSC",
+          "url": "https://www.youtube.com/results?search_query=Parmar+SSC+polity+one+shot+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "g-history",
+      "catalogId": "gk",
+      "title": "History (Modern & Ancient Highlights)",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 45,
+      "keyFocus": "IVC, Buddhism/Jainism, Delhi Sultanate/Mughals, 1857–1947 timeline, INC sessions & Governor Generals.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-g-his",
+          "type": "youtube",
+          "title": "Modern & Ancient History Blitz",
+          "creator": "Parmar SSC",
+          "url": "https://www.youtube.com/results?search_query=Parmar+SSC+history+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "g-geography",
+      "catalogId": "gk",
+      "title": "Geography (Rivers, Passes & Monsoon)",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 40,
+      "keyFocus": "Himalayan & Peninsular rivers, mountain passes, soils, national parks, atmospheric layers.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-g-geo",
+          "type": "youtube",
+          "title": "Indian Geography Visual Maps",
+          "creator": "Parmar SSC",
+          "url": "https://www.youtube.com/results?search_query=Parmar+SSC+geography+rivers+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "g-static",
+      "catalogId": "gk",
+      "title": "Static GK (Dances, Instruments, Awards)",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "keyFocus": "Classical dances & exponents, gharanas, festivals, musical instruments, Five-Year Plans & books.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-g-st",
+          "type": "youtube",
+          "title": "Static GK Classical Dance & Music",
+          "creator": "Parcham Classes",
+          "url": "https://www.youtube.com/results?search_query=Parcham+Classes+classical+dance+instruments+SSC"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "g-science",
+      "catalogId": "gk",
+      "title": "General Science (Bio, Chem, Physics)",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 40,
+      "keyFocus": "Vitamins/diseases, cell organelles, periodic trends, acids/bases, SI units, optics & mirrors.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-g-sci",
+          "type": "youtube",
+          "title": "General Science High-Yield PYQs",
+          "creator": "Parmar SSC",
+          "url": "https://www.youtube.com/results?search_query=Parmar+SSC+science+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "r-series",
+      "catalogId": "reasoning",
+      "title": "Number Series, Missing Number & Analogy",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "keyFocus": "Squares/cubes ± k, prime gaps, double difference; strict 30s skip-and-return discipline.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-r-ser",
+          "type": "youtube",
+          "title": "Number Series Modern TCS Patterns",
+          "creator": "e1 Coaching Center",
+          "url": "https://www.youtube.com/results?search_query=e1+coaching+number+series+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "r-coding",
+      "catalogId": "reasoning",
+      "title": "Coding-Decoding & Letter Series",
+      "kind": "topic",
+      "priority": 1,
+      "estimatedMinutes": 25,
+      "keyFocus": "Instant alphabet position recall (EJOTY) & opposite letter pairs (A–Z, B–Y, C–X).",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-r-cod",
+          "type": "youtube",
+          "title": "Coding-Decoding Speed Tricks",
+          "creator": "e1 Coaching Center",
+          "url": "https://www.youtube.com/results?search_query=e1+coaching+coding+decoding+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "r-syllogism",
+      "catalogId": "reasoning",
+      "title": "Syllogism & Logical Deduction",
+      "kind": "rule",
+      "priority": 1,
+      "estimatedMinutes": 30,
+      "keyFocus": "100–50 rule vs Venn diagram, 'Either-Or' conditions, 'Only a few' modern statements.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-r-syl",
+          "type": "youtube",
+          "title": "Syllogism Only a Few & Either-Or",
+          "creator": "Piyush Varshney Sir",
+          "url": "https://www.youtube.com/results?search_query=Piyush+Varshney+syllogism+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    },
+    {
+      "id": "r-puzzle-seat",
+      "catalogId": "reasoning",
+      "title": "Blood Relations, Seating & Dice",
+      "kind": "topic",
+      "priority": 2,
+      "estimatedMinutes": 35,
+      "keyFocus": "Coded relation tree symbols, opposite-face dice rules, quick inward/outward facing sketch.",
+      "status": "not_started",
+      "phases": { "concept": false, "pyq": false, "recap": false },
+      "resources": [
+        {
+          "id": "r-r-br",
+          "type": "youtube",
+          "title": "Blood Relations & Seating Puzzles",
+          "creator": "e1 Coaching Center",
+          "url": "https://www.youtube.com/results?search_query=e1+coaching+blood+relation+seating+SSC+CGL"
+        }
+      ],
+      "metrics": { "attempts": 0, "totalQuestions": 0, "totalCorrect": 0, "totalSeconds": 0 }
+    }
+  ]
+}
